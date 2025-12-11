@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>動物世界真奇妙</title>
+<style>
+body {
+  background-image: url('images/background.jpg');
+  background-size: cover;
+  text-align: center;
+}
+
+.container {
+  width: 80%;      /*佔全網頁的水平80%*/
+  padding: 10px;   /*box與contanier的距離*/
+  background: rgb(197, 197, 227);
+  margin: 100px auto; /*跟上面的距離.左右自動調整*/
+  display: flex;    /*將box由垂直變成水平*/
+  justify-self: center;   /*box置中水平對齊方式*/
+}
+
+.box {
+  width:auto;
+  height: auto;
+  background: aqua;
+  text-align: center;
+  padding: 10px;
+  margin: 20px 40px;
+}
+
+.box:hover {
+  transform: scale(1.2);
+  background: #a05e28;
+  box-shadow: 3px 3px 3px #200b7e;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 3em;
+  color: orange;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+
+}
+
+img {
+  border-radius: 10px;
+  height: 260px;
+  width: 200px;
+  margin: 10px auto;
+  cursor: pointer;
+}
+
+
+
+p {
+  font-size: 1.2em;
+  color: #333;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<h1>動物世界真奇妙</h1>
+
+<div class="container">
+  <div class="box">
+    <a href="world-animal-day.html"><img src="media/world-animal-day.jpg" alt="世界動物日"></a>
+    <p>世界動物日</p>
+  </div>
+
+  <div class="box">
+    <a href="Animal-Encyclopedia.html.html"><img src="media/index-Animal-Encyclopedia.jpg" alt="動物圖鑑"></a>
+    <p>動物圖鑑</p>
+  </div>
+
+  <div class="box">
+    <a href="funny-videos.html"><img src="media/index-funny-video.jpg" alt="有趣的影片"></a>
+    <p>有趣的影片</p>
+  </div>
+
+  <div class="box">
+    <a href="animal-map.html"><img src="media/index-animal-map.jpg" alt="動物地圖"></a>
+    <p>動物地圖</p>
+  </div>
+
+  <div class="box">
+    <a href="Questionnaire.html"><img src="media/index-Questionnaire.png" alt="問卷"></a>
+    <p>問卷</p>
+  </div>
+</div>
+
+
+</body>
+</html>
